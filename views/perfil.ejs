@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Perfil</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body class="<%= tema %>">
+    <div class="container">
+        <header>
+            <h1>Bienvenid@, <%= user.nombre %>!</h1>
+            <p>Esta es tu zona privada.</p>
+        </header>
+
+        <section>
+            <h2>Tus datos</h2>
+            <p class="c_perfil"><strong>Nombre: </strong>
+                <%= user.nombre %>
+            </p>
+            <p class="c_perfil"><strong>Email: </strong>
+                <%= user.email %>
+            </p>
+            <p class="c_perfil"><strong>Edad: </strong>
+                <%= user.edad %>
+            </p>
+            <p class="c_perfil"><strong>Ciudad: </strong>
+                <%= user.ciudad %>
+            </p>
+            <p class="c_perfil"><strong>Intereses: </strong>
+                <%= user.intereses.join(", ") %></p>
+        </section>
+
+        <section>
+            <div class=" botones-centrados">
+                    <a class="button" href="/sesiones">Sesiones</a>
+                    <a class="button" href="/carrito">Ver Carrito</a>
+                    <form action="/logout" method="POST">
+                        <button type="submit">Cerrar sesión</button>
+                    </form>
+    </div>
+    </section>
+
+    </div>
+
+
+</body>
+<footer>
+    <p>&copy; 2026 Sueños Valenti. Todos los derechos reservados.</p>
+</footer>
+
+</html>

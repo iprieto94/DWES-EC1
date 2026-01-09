@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sesiones - Sueños Valenti</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body class="<%= tema %>">
+    <div class="container">
+        <header>
+            <h1>Sesiones</h1>
+            <p>Elige las sesiones que deseas agregar a tu carrito espiritual.</p>
+
+            <nav>
+                <a class="button" href="/perfil">Mi Perfil</a>
+                <a class="button" href="/carrito">Ver Carrito</a>
+                <a href="/">Volver al Inicio</a>
+            </nav>
+        </header>
+
+        <div class="sesiones-list">
+            <h2>Selecciona tus sesiones:</h2>
+            <ul class="sesiones">
+                <% sesiones.forEach(sesion=> { %>
+                    <li class="sesion-item">
+                        <h3>
+                            <%= sesion.nombre %>
+                        </h3>
+                        <p>Tipo: <%= sesion.tipo %>
+                        </p>
+                        <p>Precio:<%= sesion.precio %>€
+                        </p>
+                        <form action="/anyadir-al-carrito" method="POST">
+                            <input type="hidden" name="id" value="<%= sesion.id %>">
+                            <button type="submit" class="button">Añadir al Carrito</button>
+                        </form>
+                    </li>
+                    <% }) %>
+            </ul>
+        </div>
+
+
+    </div>
+</body>
+
+<footer>
+    <p>&copy; 2026 Sueños Valenti. Todos los derechos reservados.</p>
+</footer>
+
+</html>

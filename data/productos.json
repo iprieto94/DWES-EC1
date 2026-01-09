@@ -1,0 +1,58 @@
+{
+  "sesiones": [
+    {
+      "id": 1,
+      "nombre": "Meditación Guiada de Chakras",
+      "tipo": "meditacion",
+      "precio": 35
+    },
+    {
+      "id": 2,
+      "nombre": "Lectura de Tarot Completa",
+      "tipo": "tarot",
+      "precio": 50
+    },
+    {
+      "id": 3,
+      "nombre": "Sesión de Reiki Energético",
+      "tipo": "reiki",
+      "precio": 65
+    },
+    {
+      "id": 4,
+      "nombre": "Coaching Espiritual Personalizado",
+      "tipo": "coaching",
+      "precio": 80
+    },
+    {
+      "id": 5,
+      "nombre": "Meditación de Abundancia",
+      "tipo": "meditacion",
+      "precio": 28
+    },
+    {
+      "id": 6,
+      "nombre": "Consulta de Tarot Express",
+      "tipo": "tarot",
+      "precio": 25
+    },
+    {
+      "id": 7,
+      "nombre": "Reiki a Distancia",
+      "tipo": "reiki",
+      "precio": 55
+    },
+    {
+      "id": 8,
+      "nombre": "Retiro Espiritual de Fin de Semana",
+      "tipo": "coaching",
+      "precio": 250
+    },
+    {
+      "id": 9,
+      "nombre": "Meditación de Sanación Emocional",
+      "tipo": "meditacion",
+      "precio": 40
+    }
+  ]
+}

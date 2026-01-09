@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preferencias - Sueños Valenti</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body class="<%= tema %>">
+    <div class="container">
+        <header>
+            <h1>Preferencias</h1>
+        </header>
+
+        <main>
+            <h2>Elige tu tema preferido:</h2>
+
+            <form action="/preferencias" method="POST" class="form-preferencias">
+
+                <div class="opciones-tema">
+                    <label class="opcion-tema">
+                        <input type="radio" name="tema" value="claro" <%=tema==="claro" ? "checked" : "" %>>
+                        <span>Modo Claro</span>
+                    </label>
+
+                    <label class="opcion-tema">
+                        <input type="radio" name="tema" value="oscuro" <%=tema==="oscuro" ? "checked" : "" %>>
+                        <span>Modo Oscuro</span>
+                    </label>
+                </div>
+
+                <div class="guardar-preferencia">
+                    <button type="submit">Guardar Preferencia</button>
+                </div>
+
+            </form>
+
+
+            <a href="/">Volver al Inicio</a>
+        </main>
+    </div>
+
+</body>
+<footer>
+    <p>&copy; 2026 Sueños Valenti. Todos los derechos reservados.</p>
+</footer>
+
+
+</html>

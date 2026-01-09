@@ -1,0 +1,15 @@
+[
+  {
+    "nombre": "Isabel",
+    "email": "prietoisa94@hotmail.com",
+    "edad": "31",
+    "ciudad": "Valencia",
+    "intereses": [
+      "meditacion",
+      "tarot",
+      "astrologia"
+    ],
+    "usuario": "admin",
+    "password": "123456"
+  }
+]

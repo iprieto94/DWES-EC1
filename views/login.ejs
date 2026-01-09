@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sueños Valenti</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body class="<%= tema %>">
+    <div class="container login">
+        <h1>Login</h1>
+        <% if (error) { %>
+            <p style="color:red">
+                <%= error %>
+            </p>
+            <% } %>
+
+                <form action="/login" method="POST">
+                    <div class="campo">
+                        <label>Usuario:</label>
+                        <input type="text" name="usuario" required>
+                    </div>
+
+                    <div class="campo">
+                        <label>Contraseña:</label>
+                        <input type="password" name="password" required>
+                    </div>
+
+                    <div class="botones-centrados">
+                        <button type="submit">Entrar</button>
+                        <a href="/registro">Registrarse</a>
+                    </div>
+                </form>
+    </div>
+
+
+</body>
+<footer>
+    <p>&copy; 2026 Sueños Valenti. Todos los derechos reservados.</p>
+</footer>
+
+</html>

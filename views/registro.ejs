@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sueños Valenti</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body class="<%= tema %>">
+    <div class="cabecera">
+        <header>
+            <h1>Registro</h1>
+            <p>Únete a nuestra comunidad</p>
+        </header>
+    </div>
+
+    <div class="form_cuerpo">
+        <form action="/registro" method="POST" class="form-registro">
+            <div class="campo">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre">
+            </div>
+
+            <div class="campo">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+            </div>
+
+            <div class="campo">
+                <label for="edad">Edad</label>
+                <input type="number" id="edad" name="edad">
+            </div>
+
+            <div class="campo">
+                <label for="ciudad">Ciudad</label>
+                <input type="text" id="ciudad" name="ciudad">
+            </div>
+
+            <p></p>
+
+            <fieldset class="campo">
+                <legend>Intereses</legend>
+
+                <label class="checkbox">
+                    <input type="checkbox" name="intereses" value="meditacion">
+                    Meditación
+                </label>
+
+                <label class="checkbox">
+                    <input type="checkbox" name="intereses" value="energia">
+                    Energía espiritual
+                </label>
+
+                <label class="checkbox">
+                    <input type="checkbox" name="intereses" value="reiki">
+                    Reiki
+                </label>
+
+                <label class="checkbox">
+                    <input type="checkbox" name="intereses" value="tarot">
+                    Tarot
+                </label>
+
+                <label class="checkbox">
+                    <input type="checkbox" name="intereses" value="astrologia">
+                    Astrologia
+                </label>
+            </fieldset>
+            <p></p>
+
+            <div class="campo">
+                <label for="usuario">Usuario:
+                    <input type="text" id="usuario" name="usuario" minlength="4" maxlength="20" required
+                        placeholder="Introduce tu usuario"></label>
+            </div>
+
+            <div class="campo">
+                <label for="password">Contraseña:
+                    <input type="password" id="password" name="password" minlength="4" maxlength="20" required
+                        placeholder="Introduce tu contraseña"></label>
+            </div>
+
+            <div class="botones-centrados">
+                <button type="submit">Enviar</button>
+                <a href="/">Volver al inicio</a>
+            </div>
+        </form>
+    </div>
+
+
+
+</body>
+<footer>
+    <p>&copy; 2026 Sueños Valenti. Todos los derechos reservados.</p>
+</footer>
+
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sueños Valenti</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body class="<%= tema %>">
+    <div class="container">
+        <header>
+            <h1>Carrito Espiritual</h1>
+            <p>Aquí están las sesiones que has añadido a tu carrito espiritual.</p>
+
+            <nav>
+                <a class="button" href="/perfil">Mi Perfil</a>
+                <a class="button" href="/sesiones">Ver Sesiones</a>
+                <a href="/">Volver al Inicio</a>
+            </nav>
+        </header>
+
+        <div class="carrito">
+            <% if (carrito.length===0) { %>
+                <p>Tu carrito está vacío. ¡Añade algunas sesiones!</p>
+                <% } else { %>
+                    <ul class="sesiones-carrito">
+                        <% let total=0; %>
+                            <% carrito.forEach(item=> { %>
+                                <li class="carrito-item">
+                                    <h3>
+                                        <%= item.nombre %>
+                                    </h3>
+                                    <p>Tipo: <%= item.tipo %>
+                                    </p>
+                                    <p>Precio: <%= item.precio %>€</p>
+                                    <p>Unidades: <%= item.unidades %>
+                                    </p>
+
+                                    <form action="/eliminar-del-carrito" method="POST" class="form-eliminar">
+                                        <input type="hidden" name="id" value="<%= item.id %>">
+                                        <button type="submit" class="button button-eliminar">Eliminar del
+                                            Carrito</button>
+                                    </form>
+                                </li>
+                                <% total +=item.precio * item.unidades; %>
+                                    <% }) %>
+                    </ul>
+                    <div class="total">
+                        <h3>Total: <%= total %>€</h3>
+                        <div class="botones-carrito">
+                            <form action="/vaciar-carrito" method="POST">
+                                <button type="submit" class="button button-eliminar">Vaciar Carrito</button>
+                            </form>
+                            <a class="button" href="/procesar-compra">Proceder con el pago</a>
+                        </div>
+                    </div>
+                    <% } %>
+        </div>
+
+
+    </div>
+</body>
+<footer>
+    <p>&copy; 2026 Sueños Valenti. Todos los derechos reservados.</p>
+</footer>
+
+</html>
