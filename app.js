@@ -332,6 +332,27 @@ app.post("/eliminar-del-carrito", (req, res) => {
 });
 
 // -----------------------------
+// RUTA POST Procesar pago
+// -----------------------------
+
+app.post('/procesar-compra', (req, res) => {
+    res.send(` 
+    <!DOCTYPE html>
+    <html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="/css/styles.css">
+        <title>Compra Exitosa</title>
+    </head>
+    <body class="${req.cookies.tema || 'claro'}">
+        <h2 class="mensaje_exito">Pago completado con éxito</h2>
+        <a href="/">Volver al inicio</a>
+    </body>
+    </html>
+    `);
+});
+
+// -----------------------------
 // LANZAR EL SERVIDOR
 // -----------------------------
 app.listen(PORT, () => {
